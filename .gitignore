@@ -1,0 +1,5 @@
+.DS_Store
+__pycache__/
+.env
+# Personal study notes and CV drafts
+notes/

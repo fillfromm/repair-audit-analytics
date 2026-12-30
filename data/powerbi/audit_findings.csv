@@ -1,0 +1,754 @@
+order_no,error_type,detail,receptionist_id
+10004,missing_part,No linked part for: Battery replacement,S02
+10010,stuck_order,In repair since 2025-12-01,S14
+10036,duplicate_row,2 identical order numbers in the export,S26
+10046,missing_part,No linked part for: Camera replacement,S01
+10048,missing_part,No linked part for: Back glass replacement,S02
+10062,price_outlier,"Charging port replacement: 460 CZK, list price 1120",S13
+10065,missing_part,No linked part for: Charging port replacement,S01
+10076,stuck_order,In repair since 2025-12-04,S08
+10078,issued_before_accepted,"Accepted 2025-12-04 10:36:00, issued 2025-12-02 10:36:00",S25
+10081,missing_issue_date,"Status is Issued, issue date is empty",S07
+10094,missing_part,No linked part for: Screen replacement,S14
+10095,price_outlier,"Speaker replacement: 688 CZK, list price 1700",S32
+10100,missing_part,No linked part for: Camera replacement,S25
+10107,missing_part,No linked part for: Battery replacement,S01
+10108,price_outlier,"Screen replacement: 225 CZK, list price 2240",S26
+10126,wrong_model_part,Screen iPhone 15 linked to iPhone 13,S31
+10127,missing_issue_date,"Status is Issued, issue date is empty",S07
+10129,issued_before_accepted,"Accepted 2025-12-05 17:59:00, issued 2025-11-16 17:59:00",S01
+10131,missing_part,No linked part for: Screen replacement,S14
+10134,wrong_model_part,Screen iPhone 12 linked to Galaxy A52,S14
+10137,missing_issue_date,"Status is Issued, issue date is empty",S07
+10140,issued_before_accepted,"Accepted 2025-12-06 11:03:00, issued 2025-11-20 11:03:00",S25
+10142,missing_issue_date,"Status is Issued, issue date is empty",S07
+10162,stuck_order,In repair since 2025-12-07,S13
+10164,stuck_order,Waiting for parts since 2025-12-07,S32
+10166,duplicate_row,2 identical order numbers in the export,S01
+10168,missing_issue_date,"Status is Issued, issue date is empty",S02
+10174,missing_issue_date,"Status is Issued, issue date is empty",S19
+10184,issued_before_accepted,"Accepted 2025-12-08 15:16:00, issued 2025-11-30 15:16:00",S19
+10189,price_outlier,"Battery replacement: 812 CZK, list price 2020",S01
+10191,stuck_order,In repair since 2025-12-08,S20
+10192,issued_before_accepted,"Accepted 2025-12-08 18:49:00, issued 2025-12-01 18:49:00",S02
+10195,price_outlier,"Screen replacement: 9025 CZK, list price 3520",S01
+10202,issued_before_accepted,"Accepted 2025-12-09 11:22:00, issued 2025-12-05 11:22:00",S08
+10211,missing_issue_date,"Status is Issued, issue date is empty",S31
+10221,missing_part,No linked part for: Screen replacement,S31
+10229,missing_issue_date,"Status is Issued, issue date is empty",S02
+10236,price_outlier,"Battery replacement: 73 CZK, list price 720",S08
+10237,missing_part,No linked part for: Screen replacement,S07
+10238,missing_part,No linked part for: Back glass replacement,S20
+10242,missing_part,No linked part for: Screen replacement,S13
+10243,missing_part,No linked part for: Charging port replacement,S01
+10244,missing_issue_date,"Status is Issued, issue date is empty",S13
+10261,price_outlier,"Screen replacement: 367 CZK, list price 3520",S07
+10268,stuck_order,In repair since 2025-12-12,S25
+10303,duplicate_row,2 identical order numbers in the export,S25
+10315,price_outlier,"Screen replacement: 367 CZK, list price 3520",S25
+10331,stuck_order,In repair since 2025-12-15,S02
+10332,duplicate_row,2 identical order numbers in the export,S20
+10333,issued_before_accepted,"Accepted 2025-12-15 18:16:00, issued 2025-12-12 18:16:00",S14
+10336,missing_technician,Technician is empty,S02
+10345,missing_part,No linked part for: Battery replacement,S31
+10347,duplicate_row,2 identical order numbers in the export,S14
+10362,stuck_order,In repair since 2025-12-17,S19
+10370,missing_part,No linked part for: Screen replacement,S32
+10372,missing_technician,Technician is empty,S20
+10387,missing_issue_date,"Status is Issued, issue date is empty",S02
+10390,price_outlier,"Screen replacement: 8500 CZK, list price 3520",S08
+10393,missing_part,No linked part for: Back glass replacement,S26
+10416,missing_issue_date,"Status is Issued, issue date is empty",S19
+10428,missing_technician,Technician is empty,S19
+10442,issued_before_accepted,"Accepted 2025-12-20 13:46:00, issued 2025-12-14 13:46:00",S08
+10444,wrong_model_part,Charging port iPhone XR linked to Galaxy A52,S02
+10451,duplicate_row,2 identical order numbers in the export,S07
+10463,wrong_model_part,Screen Pixel 7 linked to iPhone 12,S02
+10464,missing_technician,Technician is empty,S08
+10467,missing_part,No linked part for: Screen replacement,S01
+10479,missing_part,No linked part for: Battery replacement,S25
+10484,price_outlier,"Battery replacement: 150 CZK, list price 1430",S31
+10486,stuck_order,Waiting for parts since 2025-12-23,S20
+10490,stuck_order,In repair since 2025-12-23,S31
+10493,stuck_order,Waiting for parts since 2025-12-23,S13
+10495,duplicate_row,2 identical order numbers in the export,S02
+10496,duplicate_row,2 identical order numbers in the export,S01
+10499,missing_part,No linked part for: Battery replacement,S13
+10507,missing_part,No linked part for: Screen replacement,S02
+10541,missing_technician,Technician is empty,S19
+10567,missing_technician,Technician is empty,S19
+10571,missing_part,No linked part for: Screen replacement,S19
+10574,issued_before_accepted,"Accepted 2025-12-27 10:28:00, issued 2025-12-07 10:28:00",S08
+10585,missing_issue_date,"Status is Issued, issue date is empty",S19
+10592,price_outlier,"Screen replacement: 9050 CZK, list price 3520",S01
+10603,missing_part,No linked part for: Battery replacement,S26
+10606,missing_issue_date,"Status is Issued, issue date is empty",S01
+10608,wrong_model_part,Battery iPhone XR linked to iPhone 14,S26
+10614,missing_part,No linked part for: Screen replacement,S31
+10615,issued_before_accepted,"Accepted 2025-12-29 16:07:00, issued 2025-12-15 16:07:00",S20
+10616,missing_part,No linked part for: Charging port replacement,S14
+10618,stuck_order,In repair since 2025-12-29,S02
+10623,missing_part,No linked part for: Screen replacement,S32
+10625,price_outlier,"Back glass replacement: 5050 CZK, list price 2090",S32
+10640,price_outlier,"Screen replacement: 7850 CZK, list price 3040",S13
+10641,missing_part,No linked part for: Battery replacement,S26
+10644,price_outlier,"Screen replacement: 1644 CZK, list price 4160",S19
+10645,wrong_model_part,Screen iPhone 11 linked to iPhone 13,S19
+10673,missing_part,No linked part for: Charging port replacement,S20
+10677,missing_part,No linked part for: Speaker replacement,S19
+10683,missing_part,No linked part for: Back glass replacement,S07
+10707,price_outlier,"Camera replacement: 804 CZK, list price 2000",S31
+10733,missing_part,No linked part for: Battery replacement,S25
+10740,missing_part,No linked part for: Battery replacement,S20
+10745,missing_part,No linked part for: Screen replacement,S26
+10747,missing_issue_date,"Status is Issued, issue date is empty",S20
+10748,duplicate_row,2 identical order numbers in the export,S13
+10753,stuck_order,Waiting for parts since 2026-01-07,S08
+10758,missing_part,No linked part for: Charging port replacement,S19
+10759,missing_part,No linked part for: Screen replacement,S08
+10777,missing_technician,Technician is empty,S14
+10796,price_outlier,"Battery replacement: 368 CZK, list price 910",S07
+10827,missing_part,No linked part for: Screen replacement,S08
+10839,missing_part,No linked part for: Back glass replacement,S02
+10845,stuck_order,Waiting for parts since 2026-01-12,S08
+10847,missing_technician,Technician is empty,S01
+10851,missing_part,No linked part for: Charging port replacement,S14
+10852,missing_technician,Technician is empty,S08
+10865,missing_technician,Technician is empty,S08
+10883,price_outlier,"Screen replacement: 8675 CZK, list price 3520",S14
+10892,stuck_order,In repair since 2026-01-15,S31
+10902,price_outlier,"Battery replacement: 3775 CZK, list price 1490",S19
+10903,missing_part,No linked part for: Screen replacement,S02
+10911,wrong_model_part,Screen iPhone XR linked to iPhone 14,S01
+10918,missing_part,No linked part for: Screen replacement,S32
+10921,duplicate_row,2 identical order numbers in the export,S19
+10933,price_outlier,"Charging port replacement: 400 CZK, list price 980",S07
+10936,missing_part,No linked part for: Battery replacement,S07
+10942,missing_part,No linked part for: Battery replacement,S02
+10949,missing_technician,Technician is empty,S07
+10975,missing_technician,Technician is empty,S01
+10978,missing_technician,Technician is empty,S31
+10980,price_outlier,"Camera replacement: 119 CZK, list price 1160",S20
+10983,missing_part,No linked part for: Screen replacement,S07
+10984,missing_part,No linked part for: Back glass replacement,S07
+10985,missing_part,No linked part for: Screen replacement,S02
+10989,price_outlier,"Screen replacement: 476 CZK, list price 4960",S07
+11026,price_outlier,"Screen replacement: 1956 CZK, list price 4960",S20
+11028,missing_part,No linked part for: Back glass replacement,S19
+11036,missing_part,No linked part for: Screen replacement,S08
+11047,missing_part,No linked part for: Camera replacement,S26
+11066,price_outlier,"Charging port replacement: 76 CZK, list price 770",S08
+11074,stuck_order,Waiting for parts since 2026-01-28,S19
+11075,missing_part,No linked part for: Charging port replacement,S20
+11077,missing_part,No linked part for: Battery replacement,S08
+11081,issued_before_accepted,"Accepted 2026-01-28 18:15:00, issued 2026-01-24 18:15:00",S02
+11090,wrong_model_part,Screen Galaxy S23 linked to iPhone 13,S07
+11093,stuck_order,Waiting for parts since 2026-01-29,S07
+11094,missing_technician,Technician is empty,S01
+11099,wrong_model_part,Battery iPhone 15 linked to iPhone 13,S19
+11100,missing_technician,Technician is empty,S07
+11109,missing_part,No linked part for: Screen replacement,S07
+11111,missing_part,No linked part for: Screen replacement,S25
+11115,price_outlier,"Screen replacement: 340 CZK, list price 3520",S20
+11125,missing_part,No linked part for: Speaker replacement,S01
+11126,duplicate_row,2 identical order numbers in the export,S02
+11139,missing_technician,Technician is empty,S32
+11140,duplicate_row,2 identical order numbers in the export,S02
+11141,missing_issue_date,"Status is Issued, issue date is empty",S08
+11143,wrong_model_part,Camera Pixel 7 linked to Galaxy A52,S07
+11160,price_outlier,"Screen replacement: 222 CZK, list price 2240",S25
+11170,missing_part,No linked part for: Screen replacement,S32
+11184,wrong_model_part,Battery iPhone XR linked to iPhone 14,S14
+11186,missing_issue_date,"Status is Issued, issue date is empty",S08
+11199,missing_part,No linked part for: Screen replacement,S19
+11206,missing_part,No linked part for: Back glass replacement,S20
+11207,missing_part,No linked part for: Screen replacement,S08
+11210,missing_technician,Technician is empty,S13
+11213,wrong_model_part,Screen Pixel 7 linked to iPhone 12,S08
+11215,stuck_order,Waiting for parts since 2026-02-05,S20
+11220,issued_before_accepted,"Accepted 2026-02-05 16:04:00, issued 2026-01-23 16:04:00",S25
+11241,price_outlier,"Screen replacement: 266 CZK, list price 2560",S19
+11244,wrong_model_part,Battery iPhone 14 linked to iPhone 8,S14
+11245,missing_technician,Technician is empty,S08
+11262,missing_part,No linked part for: Battery replacement,S08
+11264,missing_issue_date,"Status is Issued, issue date is empty",S08
+11288,issued_before_accepted,"Accepted 2026-02-09 15:55:00, issued 2026-01-31 15:55:00",S31
+11309,stuck_order,Waiting for parts since 2026-02-10,S08
+11312,stuck_order,Waiting for parts since 2026-02-10,S07
+11323,issued_before_accepted,"Accepted 2026-02-11 15:38:00, issued 2026-01-24 15:38:00",S32
+11341,missing_part,No linked part for: Screen replacement,S01
+11360,missing_part,No linked part for: Screen replacement,S31
+11401,missing_part,No linked part for: Back glass replacement,S07
+11409,missing_part,No linked part for: Battery replacement,S07
+11417,stuck_order,In repair since 2026-02-17,S31
+11448,missing_part,No linked part for: Screen replacement,S08
+11459,missing_part,No linked part for: Camera replacement,S13
+11464,missing_part,No linked part for: Charging port replacement,S08
+11471,missing_part,No linked part for: Battery replacement,S01
+11492,missing_technician,Technician is empty,S13
+11495,missing_part,No linked part for: Charging port replacement,S25
+11498,stuck_order,Waiting for parts since 2026-02-21,S08
+11501,duplicate_row,2 identical order numbers in the export,S01
+11503,wrong_model_part,Battery iPhone XR linked to iPhone 15,S07
+11505,wrong_model_part,Battery Redmi Note 11 linked to iPhone 11,S19
+11506,missing_part,No linked part for: Screen replacement,S25
+11518,missing_part,No linked part for: Battery replacement,S20
+11531,stuck_order,Waiting for parts since 2026-02-23,S25
+11533,missing_technician,Technician is empty,S32
+11536,stuck_order,In repair since 2026-02-23,S08
+11539,price_outlier,"Screen replacement: 1240 CZK, list price 3040",S20
+11577,missing_technician,Technician is empty,S19
+11583,missing_part,No linked part for: Battery replacement,S07
+11584,missing_issue_date,"Status is Issued, issue date is empty",S19
+11599,price_outlier,"Battery replacement: 2325 CZK, list price 910",S02
+11606,issued_before_accepted,"Accepted 2026-02-27 09:14:00, issued 2026-02-26 09:14:00",S20
+11621,missing_part,No linked part for: Battery replacement,S32
+11643,price_outlier,"Battery replacement: 100 CZK, list price 1040",S26
+11652,missing_part,No linked part for: Back glass replacement,S32
+11653,missing_part,No linked part for: Battery replacement,S14
+11675,missing_technician,Technician is empty,S31
+11676,price_outlier,"Charging port replacement: 404 CZK, list price 980",S08
+11679,missing_part,No linked part for: Battery replacement,S26
+11683,missing_part,No linked part for: Back glass replacement,S07
+11689,issued_before_accepted,"Accepted 2026-03-04 18:58:00, issued 2026-02-28 18:58:00",S25
+11692,missing_issue_date,"Status is Issued, issue date is empty",S19
+11695,duplicate_row,2 identical order numbers in the export,S07
+11697,missing_part,No linked part for: Battery replacement,S20
+11705,missing_part,No linked part for: Battery replacement,S01
+11716,stuck_order,In repair since 2026-03-06,S02
+11717,missing_part,No linked part for: Speaker replacement,S32
+11721,missing_part,No linked part for: Screen replacement,S31
+11722,missing_part,No linked part for: Screen replacement,S14
+11729,stuck_order,In repair since 2026-03-07,S26
+11737,price_outlier,"Diagnostics: 29 CZK, list price 280",S07
+11744,duplicate_row,2 identical order numbers in the export,S01
+11755,missing_part,No linked part for: Charging port replacement,S32
+11756,stuck_order,In repair since 2026-03-09,S08
+11767,duplicate_row,2 identical order numbers in the export,S01
+11790,stuck_order,Waiting for parts since 2026-03-11,S19
+11801,missing_part,No linked part for: Screen replacement,S14
+11813,missing_issue_date,"Status is Issued, issue date is empty",S07
+11823,stuck_order,In repair since 2026-03-12,S25
+11835,price_outlier,"Screen replacement: 1476 CZK, list price 3520",S07
+11837,stuck_order,Waiting for parts since 2026-03-13,S19
+11845,missing_part,No linked part for: Camera replacement,S25
+11846,missing_part,No linked part for: Charging port replacement,S07
+11853,duplicate_row,2 identical order numbers in the export,S08
+11857,missing_part,No linked part for: Battery replacement,S08
+11875,wrong_model_part,Charging port Pixel 7 linked to iPhone XR,S01
+11891,price_outlier,"Screen replacement: 494 CZK, list price 4960",S02
+11906,missing_part,No linked part for: Camera replacement,S20
+11913,stuck_order,In repair since 2026-03-19,S31
+11925,stuck_order,Waiting for parts since 2026-03-20,S13
+11932,missing_part,No linked part for: Battery replacement,S14
+11936,missing_technician,Technician is empty,S19
+11954,missing_part,No linked part for: Charging port replacement,S08
+11955,wrong_model_part,Battery iPhone 13 linked to iPhone 14,S19
+11957,missing_part,No linked part for: Screen replacement,S19
+11958,missing_part,No linked part for: Screen replacement,S19
+11959,missing_part,No linked part for: Speaker replacement,S25
+11962,missing_technician,Technician is empty,S31
+11967,missing_part,No linked part for: Charging port replacement,S08
+11970,missing_issue_date,"Status is Issued, issue date is empty",S01
+11981,missing_part,No linked part for: Battery replacement,S07
+11983,missing_part,No linked part for: Speaker replacement,S08
+12014,missing_issue_date,"Status is Issued, issue date is empty",S02
+12028,stuck_order,Waiting for parts since 2026-03-27,S25
+12029,missing_part,No linked part for: Screen replacement,S01
+12035,duplicate_row,2 identical order numbers in the export,S20
+12038,price_outlier,"Screen replacement: 470 CZK, list price 4640",S25
+12046,issued_before_accepted,"Accepted 2026-03-28 17:10:00, issued 2026-03-17 17:10:00",S20
+12049,missing_part,No linked part for: Back glass replacement,S02
+12052,missing_part,No linked part for: Screen replacement,S08
+12082,missing_issue_date,"Status is Issued, issue date is empty",S08
+12087,price_outlier,"Diagnostics: 212 CZK, list price 520",S32
+12089,missing_issue_date,"Status is Issued, issue date is empty",S25
+12100,wrong_model_part,Screen Galaxy S23 linked to iPhone 11,S20
+12102,wrong_model_part,Charging port iPhone 12 linked to iPhone 14,S25
+12103,missing_part,No linked part for: Screen replacement,S32
+12106,missing_part,No linked part for: Back glass replacement,S02
+12112,missing_part,No linked part for: Screen replacement,S14
+12130,missing_technician,Technician is empty,S07
+12134,price_outlier,"Screen replacement: 892 CZK, list price 2240",S08
+12137,missing_part,No linked part for: Back glass replacement,S08
+12139,price_outlier,"Screen replacement: 8600 CZK, list price 3520",S31
+12143,missing_part,No linked part for: Charging port replacement,S20
+12163,missing_part,No linked part for: Battery replacement,S02
+12172,missing_part,No linked part for: Speaker replacement,S08
+12176,stuck_order,In repair since 2026-04-06,S01
+12196,wrong_model_part,Battery iPhone 8 linked to iPhone 14,S14
+12213,price_outlier,"Screen replacement: 4450 CZK, list price 1760",S20
+12220,missing_part,No linked part for: Speaker replacement,S25
+12240,missing_issue_date,"Status is Issued, issue date is empty",S19
+12251,missing_part,No linked part for: Battery replacement,S20
+12254,missing_part,No linked part for: Charging port replacement,S31
+12264,missing_part,No linked part for: Camera replacement,S01
+12273,missing_part,No linked part for: Screen replacement,S13
+12274,missing_part,No linked part for: Charging port replacement,S02
+12284,missing_part,No linked part for: Battery replacement,S02
+12297,missing_issue_date,"Status is Issued, issue date is empty",S13
+12298,missing_issue_date,"Status is Issued, issue date is empty",S26
+12303,duplicate_row,2 identical order numbers in the export,S32
+12304,price_outlier,"Cleaning: 77 CZK, list price 780",S26
+12307,price_outlier,"Screen replacement: 369 CZK, list price 3520",S32
+12315,missing_technician,Technician is empty,S08
+12316,price_outlier,"Screen replacement: 1396 CZK, list price 3520",S07
+12325,missing_part,No linked part for: Battery replacement,S14
+12336,missing_part,No linked part for: Charging port replacement,S08
+12338,missing_part,No linked part for: Battery replacement,S02
+12340,stuck_order,Waiting for parts since 2026-04-16,S20
+12367,wrong_model_part,Screen Galaxy A52 linked to iPhone XR,S01
+12375,missing_part,No linked part for: Screen replacement,S02
+12378,issued_before_accepted,"Accepted 2026-04-18 17:49:00, issued 2026-04-06 17:49:00",S13
+12390,missing_part,No linked part for: Screen replacement,S31
+12432,issued_before_accepted,"Accepted 2026-04-22 17:25:00, issued 2026-04-06 17:25:00",S19
+12445,missing_part,No linked part for: Screen replacement,S32
+12449,missing_part,No linked part for: Screen replacement,S01
+12457,missing_part,No linked part for: Speaker replacement,S02
+12466,missing_part,No linked part for: Battery replacement,S08
+12471,missing_technician,Technician is empty,S32
+12478,missing_part,No linked part for: Battery replacement,S32
+12489,price_outlier,"Charging port replacement: 194 CZK, list price 2030",S08
+12514,missing_part,No linked part for: Battery replacement,S25
+12516,missing_part,No linked part for: Battery replacement,S02
+12522,missing_part,No linked part for: Screen replacement,S07
+12534,issued_before_accepted,"Accepted 2026-04-28 17:03:00, issued 2026-04-24 17:03:00",S13
+12535,duplicate_row,2 identical order numbers in the export,S02
+12550,duplicate_row,2 identical order numbers in the export,S19
+12569,duplicate_row,2 identical order numbers in the export,S08
+12571,missing_part,No linked part for: Charging port replacement,S08
+12575,missing_part,No linked part for: Battery replacement,S25
+12590,missing_issue_date,"Status is Issued, issue date is empty",S19
+12598,stuck_order,In repair since 2026-05-03,S20
+12600,missing_part,No linked part for: Charging port replacement,S19
+12603,missing_part,No linked part for: Charging port replacement,S26
+12612,missing_part,No linked part for: Screen replacement,S07
+12615,missing_part,No linked part for: Battery replacement,S31
+12616,missing_part,No linked part for: Speaker replacement,S32
+12624,missing_part,No linked part for: Battery replacement,S01
+12647,missing_part,No linked part for: Screen replacement,S14
+12649,missing_part,No linked part for: Back glass replacement,S19
+12653,missing_part,No linked part for: Charging port replacement,S19
+12658,missing_part,No linked part for: Screen replacement,S02
+12659,missing_part,No linked part for: Screen replacement,S01
+12660,price_outlier,"Software restore: 101 CZK, list price 1040",S26
+12663,missing_technician,Technician is empty,S13
+12666,missing_part,No linked part for: Battery replacement,S32
+12673,missing_part,No linked part for: Screen replacement,S01
+12689,missing_part,No linked part for: Screen replacement,S13
+12706,missing_part,No linked part for: Screen replacement,S32
+12712,missing_technician,Technician is empty,S07
+12724,missing_part,No linked part for: Screen replacement,S14
+12725,missing_part,No linked part for: Battery replacement,S19
+12727,missing_part,No linked part for: Battery replacement,S20
+12734,duplicate_row,2 identical order numbers in the export,S19
+12737,missing_part,No linked part for: Battery replacement,S07
+12738,price_outlier,"Camera replacement: 1356 CZK, list price 3260",S32
+12743,missing_part,No linked part for: Battery replacement,S13
+12746,missing_part,No linked part for: Battery replacement,S26
+12753,issued_before_accepted,"Accepted 2026-05-13 11:33:00, issued 2026-05-07 11:33:00",S02
+12754,price_outlier,"Screen replacement: 265 CZK, list price 2560",S02
+12766,missing_technician,Technician is empty,S19
+12777,missing_part,No linked part for: Battery replacement,S07
+12785,missing_part,No linked part for: Screen replacement,S31
+12797,missing_issue_date,"Status is Issued, issue date is empty",S02
+12807,missing_issue_date,"Status is Issued, issue date is empty",S02
+12810,stuck_order,Waiting for parts since 2026-05-16,S01
+12811,missing_part,No linked part for: Screen replacement,S08
+12813,wrong_model_part,Screen Redmi Note 11 linked to iPhone 15,S07
+12815,missing_issue_date,"Status is Issued, issue date is empty",S31
+12819,missing_part,No linked part for: Charging port replacement,S07
+12822,missing_technician,Technician is empty,S32
+12826,missing_part,No linked part for: Screen replacement,S26
+12830,price_outlier,"Battery replacement: 3450 CZK, list price 1430",S07
+12845,wrong_model_part,Battery iPhone 11 linked to iPhone 13,S32
+12850,duplicate_row,2 identical order numbers in the export,S01
+12878,missing_part,No linked part for: Battery replacement,S19
+12900,stuck_order,In repair since 2026-05-22,S26
+12904,missing_technician,Technician is empty,S19
+12906,missing_issue_date,"Status is Issued, issue date is empty",S31
+12922,missing_technician,Technician is empty,S07
+12933,missing_part,No linked part for: Battery replacement,S26
+12934,missing_part,No linked part for: Battery replacement,S19
+12952,price_outlier,"Screen replacement: 1712 CZK, list price 4160",S19
+12956,missing_part,No linked part for: Battery replacement,S19
+12964,missing_part,No linked part for: Screen replacement,S01
+12968,price_outlier,"Back glass replacement: 3325 CZK, list price 1330",S19
+12969,missing_part,No linked part for: Screen replacement,S07
+12972,duplicate_row,2 identical order numbers in the export,S19
+12979,wrong_model_part,Battery iPhone 15 linked to iPhone 11,S02
+12995,missing_part,No linked part for: Charging port replacement,S07
+13005,price_outlier,"Battery replacement: 175 CZK, list price 1690",S07
+13008,missing_part,No linked part for: Screen replacement,S07
+13015,price_outlier,"Speaker replacement: 1550 CZK, list price 600",S19
+13024,missing_technician,Technician is empty,S26
+13026,missing_issue_date,"Status is Issued, issue date is empty",S13
+13031,duplicate_row,2 identical order numbers in the export,S32
+13037,missing_part,No linked part for: Camera replacement,S02
+13043,duplicate_row,2 identical order numbers in the export,S31
+13058,stuck_order,In repair since 2026-06-03,S19
+13061,missing_part,No linked part for: Battery replacement,S07
+13062,missing_part,No linked part for: Screen replacement,S14
+13067,missing_technician,Technician is empty,S20
+13081,missing_part,No linked part for: Screen replacement,S20
+13083,wrong_model_part,Back glass iPhone 12 linked to iPhone 13,S07
+13087,price_outlier,"Battery replacement: 127 CZK, list price 1240",S25
+13088,missing_technician,Technician is empty,S02
+13097,missing_technician,Technician is empty,S20
+13100,missing_part,No linked part for: Battery replacement,S01
+13112,price_outlier,"Battery replacement: 92 CZK, list price 910",S25
+13120,price_outlier,"Camera replacement: 664 CZK, list price 1680",S32
+13129,issued_before_accepted,"Accepted 2026-06-07 14:24:00, issued 2026-05-27 14:24:00",S02
+13135,missing_part,No linked part for: Speaker replacement,S02
+13142,missing_issue_date,"Status is Issued, issue date is empty",S13
+13143,missing_issue_date,"Status is Issued, issue date is empty",S08
+13144,missing_part,No linked part for: Screen replacement,S20
+13153,missing_part,No linked part for: Camera replacement,S02
+13157,price_outlier,"Charging port replacement: 96 CZK, list price 980",S14
+13161,missing_technician,Technician is empty,S07
+13176,duplicate_row,2 identical order numbers in the export,S01
+13177,missing_issue_date,"Status is Issued, issue date is empty",S14
+13180,issued_before_accepted,"Accepted 2026-06-10 14:47:00, issued 2026-06-08 14:47:00",S08
+13213,missing_issue_date,"Status is Issued, issue date is empty",S19
+13214,missing_issue_date,"Status is Issued, issue date is empty",S13
+13221,missing_part,No linked part for: Screen replacement,S25
+13228,duplicate_row,2 identical order numbers in the export,S25
+13231,stuck_order,Waiting for parts since 2026-06-12,S31
+13254,price_outlier,"Diagnostics: 88 CZK, list price 220",S01
+13256,missing_part,No linked part for: Battery replacement,S20
+13261,wrong_model_part,Battery iPhone 11 linked to Galaxy S23,S19
+13271,missing_part,No linked part for: Battery replacement,S13
+13280,issued_before_accepted,"Accepted 2026-06-16 17:42:00, issued 2026-06-12 17:42:00",S31
+13291,missing_issue_date,"Status is Issued, issue date is empty",S14
+13296,stuck_order,Waiting for parts since 2026-06-18,S31
+13306,missing_part,No linked part for: Screen replacement,S20
+13321,wrong_model_part,Screen iPhone 15 linked to iPhone 14,S20
+13328,stuck_order,Waiting for parts since 2026-06-19,S25
+13329,missing_technician,Technician is empty,S26
+13345,missing_part,No linked part for: Screen replacement,S14
+13348,missing_part,No linked part for: Screen replacement,S26
+13351,missing_part,No linked part for: Battery replacement,S31
+13357,duplicate_row,2 identical order numbers in the export,S26
+13385,missing_part,No linked part for: Screen replacement,S20
+13389,missing_issue_date,"Status is Issued, issue date is empty",S02
+13394,missing_technician,Technician is empty,S20
+13397,missing_part,No linked part for: Screen replacement,S13
+13398,price_outlier,"Diagnostics: 1075 CZK, list price 440",S02
+13406,duplicate_row,2 identical order numbers in the export,S32
+13410,missing_part,No linked part for: Battery replacement,S19
+13419,stuck_order,In repair since 2026-06-25,S02
+13421,duplicate_row,2 identical order numbers in the export,S32
+13436,missing_part,No linked part for: Screen replacement,S13
+13442,stuck_order,In repair since 2026-06-26,S07
+13453,price_outlier,"Diagnostics: 148 CZK, list price 380",S31
+13459,missing_part,No linked part for: Back glass replacement,S19
+13461,stuck_order,Waiting for parts since 2026-06-27,S31
+13487,issued_before_accepted,"Accepted 2026-06-29 10:06:00, issued 2026-06-17 10:06:00",S19
+13523,missing_part,No linked part for: Speaker replacement,S19
+13529,missing_issue_date,"Status is Issued, issue date is empty",S20
+13551,missing_issue_date,"Status is Issued, issue date is empty",S32
+13558,stuck_order,Waiting for parts since 2026-07-03,S19
+13567,missing_part,No linked part for: Battery replacement,S19
+13570,missing_technician,Technician is empty,S25
+13572,wrong_model_part,Screen iPhone 13 linked to iPhone 12,S08
+13577,missing_technician,Technician is empty,S08
+13595,missing_technician,Technician is empty,S01
+13600,price_outlier,"Speaker replacement: 2575 CZK, list price 1040",S32
+13636,missing_part,No linked part for: Battery replacement,S20
+13642,missing_part,No linked part for: Screen replacement,S08
+13643,missing_part,No linked part for: Screen replacement,S31
+13659,stuck_order,Waiting for parts since 2026-07-09,S13
+13661,duplicate_row,2 identical order numbers in the export,S25
+13662,wrong_model_part,Camera iPhone 15 linked to iPhone 12,S07
+13670,stuck_order,Waiting for parts since 2026-07-09,S14
+13676,missing_part,No linked part for: Battery replacement,S08
+13684,missing_issue_date,"Status is Issued, issue date is empty",S07
+13685,missing_part,No linked part for: Battery replacement,S31
+13691,missing_part,No linked part for: Battery replacement,S01
+13695,price_outlier,"Screen replacement: 4400 CZK, list price 1760",S25
+13697,wrong_model_part,Charging port iPhone 12 linked to iPhone 13,S02
+13702,missing_part,No linked part for: Battery replacement,S08
+13714,missing_issue_date,"Status is Issued, issue date is empty",S14
+13723,missing_part,No linked part for: Screen replacement,S07
+13742,missing_part,No linked part for: Screen replacement,S20
+13753,missing_part,No linked part for: Battery replacement,S19
+13765,wrong_model_part,Screen iPhone 14 linked to Galaxy S23,S26
+13770,missing_part,No linked part for: Battery replacement,S19
+13771,missing_part,No linked part for: Charging port replacement,S01
+13782,missing_technician,Technician is empty,S01
+13783,missing_technician,Technician is empty,S20
+13784,wrong_model_part,Screen iPhone XR linked to Galaxy A52,S14
+13794,issued_before_accepted,"Accepted 2026-07-16 18:25:00, issued 2026-07-05 18:25:00",S25
+13796,missing_issue_date,"Status is Issued, issue date is empty",S07
+13806,wrong_model_part,Screen Galaxy S21 linked to iPhone 11,S20
+13808,missing_part,No linked part for: Screen replacement,S08
+13821,missing_part,No linked part for: Back glass replacement,S08
+13830,stuck_order,Waiting for parts since 2026-07-20,S14
+13832,missing_part,No linked part for: Battery replacement,S20
+13833,duplicate_row,2 identical order numbers in the export,S14
+13836,missing_part,No linked part for: Battery replacement,S19
+13842,price_outlier,"Battery replacement: 108 CZK, list price 1040",S20
+13865,missing_part,No linked part for: Screen replacement,S13
+13867,missing_issue_date,"Status is Issued, issue date is empty",S14
+13873,price_outlier,"Charging port replacement: 2800 CZK, list price 1120",S20
+13879,missing_issue_date,"Status is Issued, issue date is empty",S07
+13885,price_outlier,"Screen replacement: 1020 CZK, list price 2560",S01
+13886,missing_part,No linked part for: Screen replacement,S07
+13897,price_outlier,"Screen replacement: 5500 CZK, list price 2240",S19
+13922,missing_part,No linked part for: Screen replacement,S01
+13943,price_outlier,"Screen replacement: 232 CZK, list price 2240",S01
+13945,missing_part,No linked part for: Screen replacement,S25
+13956,missing_part,No linked part for: Screen replacement,S20
+13960,price_outlier,"Screen replacement: 1420 CZK, list price 3520",S14
+13972,missing_part,No linked part for: Screen replacement,S19
+13977,missing_part,No linked part for: Charging port replacement,S32
+13982,missing_issue_date,"Status is Issued, issue date is empty",S19
+13983,missing_part,No linked part for: Screen replacement,S19
+14002,stuck_order,Waiting for parts since 2026-07-29,S02
+14003,missing_part,No linked part for: Charging port replacement,S25
+14005,missing_part,No linked part for: Battery replacement,S31
+14012,missing_technician,Technician is empty,S08
+14019,missing_part,No linked part for: Charging port replacement,S19
+14025,missing_part,No linked part for: Battery replacement,S02
+14034,missing_issue_date,"Status is Issued, issue date is empty",S14
+14057,missing_technician,Technician is empty,S25
+14061,duplicate_row,2 identical order numbers in the export,S19
+14063,missing_part,No linked part for: Charging port replacement,S26
+14080,missing_part,No linked part for: Back glass replacement,S08
+14088,missing_issue_date,"Status is Issued, issue date is empty",S19
+14091,missing_part,No linked part for: Battery replacement,S02
+14094,price_outlier,"Battery replacement: 148 CZK, list price 1430",S01
+14105,price_outlier,"Screen replacement: 5500 CZK, list price 2240",S25
+14108,stuck_order,Waiting for parts since 2026-08-05,S19
+14118,stuck_order,Waiting for parts since 2026-08-05,S19
+14126,missing_part,No linked part for: Back glass replacement,S25
+14135,missing_part,No linked part for: Screen replacement,S20
+14166,stuck_order,Waiting for parts since 2026-08-08,S08
+14179,price_outlier,"Charging port replacement: 156 CZK, list price 1540",S02
+14184,missing_issue_date,"Status is Issued, issue date is empty",S07
+14186,missing_issue_date,"Status is Issued, issue date is empty",S02
+14187,price_outlier,"Diagnostics: 1050 CZK, list price 440",S13
+14200,missing_issue_date,"Status is Issued, issue date is empty",S20
+14203,missing_issue_date,"Status is Issued, issue date is empty",S20
+14205,stuck_order,Waiting for parts since 2026-08-11,S31
+14207,missing_part,No linked part for: Screen replacement,S07
+14221,missing_part,No linked part for: Battery replacement,S01
+14228,missing_issue_date,"Status is Issued, issue date is empty",S19
+14268,wrong_model_part,Battery iPhone 15 linked to Galaxy S21,S19
+14270,missing_part,No linked part for: Screen replacement,S02
+14271,missing_technician,Technician is empty,S25
+14273,wrong_model_part,Speaker iPhone 15 linked to Pixel 7,S20
+14278,missing_part,No linked part for: Screen replacement,S31
+14281,price_outlier,"Charging port replacement: 114 CZK, list price 1120",S26
+14282,missing_part,No linked part for: Battery replacement,S19
+14286,missing_part,No linked part for: Battery replacement,S02
+14292,stuck_order,In repair since 2026-08-16,S01
+14295,missing_part,No linked part for: Battery replacement,S32
+14299,wrong_model_part,Battery Redmi Note 11 linked to Galaxy A52,S32
+14312,missing_part,No linked part for: Battery replacement,S19
+14323,duplicate_row,2 identical order numbers in the export,S31
+14330,duplicate_row,2 identical order numbers in the export,S02
+14340,duplicate_row,2 identical order numbers in the export,S20
+14348,missing_technician,Technician is empty,S19
+14351,issued_before_accepted,"Accepted 2026-08-20 17:47:00, issued 2026-08-05 17:47:00",S19
+14363,missing_part,No linked part for: Screen replacement,S02
+14364,missing_part,No linked part for: Screen replacement,S19
+14366,wrong_model_part,Speaker iPhone 14 linked to iPhone 11,S19
+14375,missing_part,No linked part for: Screen replacement,S01
+14376,missing_part,No linked part for: Battery replacement,S02
+14390,missing_part,No linked part for: Screen replacement,S19
+14393,missing_part,No linked part for: Screen replacement,S31
+14396,issued_before_accepted,"Accepted 2026-08-24 13:01:00, issued 2026-08-16 13:01:00",S07
+14402,missing_part,No linked part for: Screen replacement,S31
+14427,missing_part,No linked part for: Screen replacement,S02
+14435,issued_before_accepted,"Accepted 2026-08-26 14:58:00, issued 2026-08-25 14:58:00",S19
+14436,missing_technician,Technician is empty,S26
+14441,missing_part,No linked part for: Screen replacement,S14
+14457,stuck_order,In repair since 2026-08-27,S08
+14466,duplicate_row,2 identical order numbers in the export,S25
+14469,missing_part,No linked part for: Screen replacement,S20
+14470,missing_part,No linked part for: Battery replacement,S01
+14476,missing_part,No linked part for: Charging port replacement,S07
+14481,missing_issue_date,"Status is Issued, issue date is empty",S08
+14483,price_outlier,"Back glass replacement: 864 CZK, list price 2090",S19
+14484,missing_issue_date,"Status is Issued, issue date is empty",S02
+14489,missing_part,No linked part for: Battery replacement,S25
+14492,duplicate_row,2 identical order numbers in the export,S13
+14497,missing_technician,Technician is empty,S25
+14498,duplicate_row,2 identical order numbers in the export,S25
+14505,missing_part,No linked part for: Screen replacement,S07
+14508,price_outlier,"Screen replacement: 4625 CZK, list price 1760",S25
+14510,wrong_model_part,Back glass Redmi Note 11 linked to iPhone 15,S19
+14511,missing_part,No linked part for: Speaker replacement,S14
+14514,stuck_order,In repair since 2026-08-31,S02
+14515,missing_part,No linked part for: Speaker replacement,S14
+14517,missing_part,No linked part for: Battery replacement,S07
+14526,missing_issue_date,"Status is Issued, issue date is empty",S07
+14527,missing_part,No linked part for: Screen replacement,S19
+14535,missing_part,No linked part for: Screen replacement,S02
+14536,missing_part,No linked part for: Screen replacement,S07
+14542,missing_part,No linked part for: Battery replacement,S31
+14544,price_outlier,"Screen replacement: 228 CZK, list price 2240",S13
+14552,missing_technician,Technician is empty,S19
+14562,missing_issue_date,"Status is Issued, issue date is empty",S08
+14563,wrong_model_part,Charging port Pixel 7 linked to iPhone 15,S01
+14565,stuck_order,Waiting for parts since 2026-09-03,S32
+14576,missing_issue_date,"Status is Issued, issue date is empty",S20
+14577,missing_part,No linked part for: Battery replacement,S08
+14578,price_outlier,"Screen replacement: 214 CZK, list price 2240",S26
+14583,stuck_order,In repair since 2026-09-04,S08
+14587,missing_part,No linked part for: Screen replacement,S20
+14616,missing_technician,Technician is empty,S13
+14619,issued_before_accepted,"Accepted 2026-09-07 13:36:00, issued 2026-08-31 13:36:00",S25
+14621,missing_part,No linked part for: Battery replacement,S01
+14629,missing_part,No linked part for: Screen replacement,S01
+14668,missing_part,No linked part for: Screen replacement,S20
+14692,missing_issue_date,"Status is Issued, issue date is empty",S08
+14695,missing_part,No linked part for: Screen replacement,S19
+14702,missing_part,No linked part for: Battery replacement,S26
+14704,missing_part,No linked part for: Charging port replacement,S07
+14710,missing_issue_date,"Status is Issued, issue date is empty",S20
+14712,missing_part,No linked part for: Speaker replacement,S02
+14718,missing_part,No linked part for: Back glass replacement,S07
+14723,price_outlier,"Battery replacement: 108 CZK, list price 1040",S02
+14733,missing_technician,Technician is empty,S01
+14742,missing_part,No linked part for: Screen replacement,S01
+14745,missing_technician,Technician is empty,S25
+14747,missing_issue_date,"Status is Issued, issue date is empty",S02
+14748,stuck_order,Waiting for parts since 2026-09-15,S07
+14755,stuck_order,Waiting for parts since 2026-09-15,S25
+14769,issued_before_accepted,"Accepted 2026-09-16 13:12:00, issued 2026-09-02 13:12:00",S19
+14771,issued_before_accepted,"Accepted 2026-09-16 14:33:00, issued 2026-09-15 14:33:00",S01
+14777,missing_part,No linked part for: Screen replacement,S25
+14787,missing_part,No linked part for: Charging port replacement,S32
+14794,price_outlier,"Diagnostics: 116 CZK, list price 280",S31
+14815,duplicate_row,2 identical order numbers in the export,S20
+14856,missing_technician,Technician is empty,S26
+14863,missing_issue_date,"Status is Issued, issue date is empty",S02
+14872,missing_part,No linked part for: Battery replacement,S26
+14874,missing_technician,Technician is empty,S20
+14886,price_outlier,"Screen replacement: 258 CZK, list price 2560",S20
+14904,stuck_order,In repair since 2026-09-23,S20
+14914,missing_part,No linked part for: Camera replacement,S13
+14917,price_outlier,"Screen replacement: 7250 CZK, list price 3040",S20
+14927,stuck_order,Waiting for parts since 2026-09-25,S02
+14935,missing_technician,Technician is empty,S32
+14944,missing_part,No linked part for: Screen replacement,S07
+14952,missing_part,No linked part for: Screen replacement,S14
+14967,wrong_model_part,Screen Redmi Note 11 linked to iPhone 11,S19
+14970,stuck_order,Waiting for parts since 2026-09-27,S26
+14979,missing_part,No linked part for: Charging port replacement,S13
+14982,missing_part,No linked part for: Screen replacement,S07
+14992,missing_technician,Technician is empty,S19
+14996,missing_technician,Technician is empty,S01
+15003,missing_issue_date,"Status is Issued, issue date is empty",S20
+15009,missing_technician,Technician is empty,S20
+15017,missing_issue_date,"Status is Issued, issue date is empty",S08
+15024,stuck_order,In repair since 2026-09-30,S19
+15026,missing_technician,Technician is empty,S20
+15032,duplicate_row,2 identical order numbers in the export,S13
+15038,missing_issue_date,"Status is Issued, issue date is empty",S08
+15048,price_outlier,"Charging port replacement: 114 CZK, list price 1120",S20
+15052,price_outlier,"Charging port replacement: 640 CZK, list price 1610",S14
+15066,missing_part,No linked part for: Speaker replacement,S20
+15068,price_outlier,"Diagnostics: 84 CZK, list price 220",S20
+15092,missing_technician,Technician is empty,S26
+15100,price_outlier,"Charging port replacement: 4550 CZK, list price 1820",S20
+15106,price_outlier,"Charging port replacement: 520 CZK, list price 1330",S19
+15110,missing_part,No linked part for: Screen replacement,S08
+15113,duplicate_row,2 identical order numbers in the export,S14
+15115,missing_part,No linked part for: Charging port replacement,S31
+15118,wrong_model_part,Battery iPhone 11 linked to iPhone XR,S02
+15121,missing_part,No linked part for: Screen replacement,S01
+15123,missing_part,No linked part for: Camera replacement,S08
+15134,missing_part,No linked part for: Screen replacement,S08
+15141,missing_issue_date,"Status is Issued, issue date is empty",S19
+15150,missing_technician,Technician is empty,S19
+15155,issued_before_accepted,"Accepted 2026-10-08 17:46:00, issued 2026-09-20 17:46:00",S19
+15201,missing_issue_date,"Status is Issued, issue date is empty",S08
+15217,price_outlier,"Screen replacement: 8825 CZK, list price 3520",S20
+15219,missing_part,No linked part for: Screen replacement,S20
+15234,missing_part,No linked part for: Battery replacement,S13
+15252,price_outlier,"Camera replacement: 202 CZK, list price 2000",S25
+15254,price_outlier,"Screen replacement: 366 CZK, list price 3520",S13
+15277,wrong_model_part,Charging port iPhone 13 linked to iPhone 12,S07
+15294,missing_technician,Technician is empty,S01
+15311,missing_part,No linked part for: Back glass replacement,S07
+15314,price_outlier,"Screen replacement: 1444 CZK, list price 3680",S32
+15349,price_outlier,"Software restore: 236 CZK, list price 560",S19
+15350,missing_technician,Technician is empty,S01
+15356,missing_part,No linked part for: Screen replacement,S25
+15374,missing_part,No linked part for: Battery replacement,S07
+15376,missing_part,No linked part for: Battery replacement,S19
+15377,missing_part,No linked part for: Battery replacement,S25
+15383,issued_before_accepted,"Accepted 2026-10-23 10:26:00, issued 2026-10-07 10:26:00",S07
+15390,missing_part,No linked part for: Screen replacement,S20
+15391,missing_part,No linked part for: Battery replacement,S19
+15396,missing_part,No linked part for: Screen replacement,S20
+15397,wrong_model_part,Screen iPhone XR linked to iPhone 12,S14
+15402,missing_issue_date,"Status is Issued, issue date is empty",S02
+15403,wrong_model_part,Camera iPhone 14 linked to iPhone 12,S20
+15412,wrong_model_part,Camera Galaxy A52 linked to Galaxy S23,S13
+15415,wrong_model_part,Charging port iPhone 15 linked to Galaxy S23,S19
+15417,missing_part,No linked part for: Charging port replacement,S02
+15426,missing_part,No linked part for: Battery replacement,S20
+15428,missing_part,No linked part for: Screen replacement,S01
+15430,price_outlier,"Diagnostics: 54 CZK, list price 520",S20
+15435,missing_part,No linked part for: Screen replacement,S20
+15446,issued_before_accepted,"Accepted 2026-10-27 11:50:00, issued 2026-10-07 11:50:00",S02
+15460,missing_part,No linked part for: Battery replacement,S25
+15462,duplicate_row,2 identical order numbers in the export,S08
+15471,price_outlier,"Camera replacement: 1092 CZK, list price 2730",S14
+15474,price_outlier,"Screen replacement: 7975 CZK, list price 3040",S07
+15482,duplicate_row,2 identical order numbers in the export,S31
+15503,missing_part,No linked part for: Battery replacement,S07
+15524,price_outlier,"Screen replacement: 5775 CZK, list price 2240",S02
+15532,missing_technician,Technician is empty,S25
+15537,price_outlier,"Battery replacement: 106 CZK, list price 1040",S19
+15545,missing_technician,Technician is empty,S19
+15556,price_outlier,"Screen replacement: 724 CZK, list price 1760",S20
+15557,price_outlier,"Charging port replacement: 392 CZK, list price 980",S01
+15561,missing_part,No linked part for: Screen replacement,S20
+15568,price_outlier,"Speaker replacement: 87 CZK, list price 880",S01
+15592,missing_part,No linked part for: Charging port replacement,S20
+15609,missing_issue_date,"Status is Issued, issue date is empty",S19
+15613,duplicate_row,2 identical order numbers in the export,S07
+15619,missing_part,No linked part for: Battery replacement,S25
+15620,missing_part,No linked part for: Camera replacement,S20
+15622,price_outlier,"Screen replacement: 7950 CZK, list price 3040",S02
+15628,missing_part,No linked part for: Screen replacement,S20
+15632,missing_part,No linked part for: Camera replacement,S19
+15634,wrong_model_part,Charging port Galaxy S23 linked to iPhone 13,S20
+15641,missing_part,No linked part for: Screen replacement,S26
+15646,missing_part,No linked part for: Speaker replacement,S02
+15660,missing_part,No linked part for: Charging port replacement,S13
+15661,missing_part,No linked part for: Battery replacement,S01
+15719,missing_part,No linked part for: Screen replacement,S07
+15733,wrong_model_part,Screen Galaxy S21 linked to Pixel 7,S26
+15739,missing_part,No linked part for: Battery replacement,S14
+15747,missing_part,No linked part for: Camera replacement,S13
+15759,missing_part,No linked part for: Back glass replacement,S20
+15762,missing_part,No linked part for: Battery replacement,S20
+15773,missing_part,No linked part for: Battery replacement,S31
+15779,price_outlier,"Screen replacement: 1216 CZK, list price 3040",S01
+15796,price_outlier,"Screen replacement: 503 CZK, list price 4960",S20
+15801,missing_part,No linked part for: Charging port replacement,S02
+15805,missing_part,No linked part for: Camera replacement,S07
+15815,missing_part,No linked part for: Screen replacement,S31
+15821,missing_part,No linked part for: Screen replacement,S25
+15840,missing_issue_date,"Status is Issued, issue date is empty",S20
+15847,missing_part,No linked part for: Charging port replacement,S13
+15855,missing_technician,Technician is empty,S14
+15880,missing_issue_date,"Status is Issued, issue date is empty",S19
+15892,missing_part,No linked part for: Screen replacement,S25
+15900,missing_technician,Technician is empty,S07
+15908,missing_part,No linked part for: Camera replacement,S19
+15915,missing_part,No linked part for: Screen replacement,S02
+15923,missing_part,No linked part for: Screen replacement,S01
+15942,wrong_model_part,Back glass Redmi Note 11 linked to iPhone 12,S19
+15946,missing_part,No linked part for: Battery replacement,S20
+15952,issued_before_accepted,"Accepted 2026-11-26 18:30:00, issued 2026-11-12 18:30:00",S25
+15955,missing_part,No linked part for: Battery replacement,S31
+15966,missing_part,No linked part for: Screen replacement,S14
+15969,issued_before_accepted,"Accepted 2026-11-28 12:04:00, issued 2026-11-23 12:04:00",S32
+15976,missing_part,No linked part for: Battery replacement,S19

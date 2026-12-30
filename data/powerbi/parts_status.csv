@@ -1,0 +1,433 @@
+branch_name,part_no,part_name,unit_cost,weekly_avg,in_stock,reorder_point,stock_status
+Branch 1,PT-001,Screen iPhone 11,1080,1.27,7,3,OK
+Branch 1,PT-002,Battery iPhone 11,440,1.23,8,2,OK
+Branch 1,PT-003,Charging port iPhone 11,470,0.62,6,2,OK
+Branch 1,PT-004,Back glass iPhone 11,640,0.31,2,1,OK
+Branch 1,PT-005,Camera iPhone 11,710,0.19,1,1,Reorder
+Branch 1,PT-006,Speaker iPhone 11,370,0.15,1,1,Reorder
+Branch 1,PT-007,Screen iPhone 12,1280,1.85,15,3,OK
+Branch 1,PT-008,Battery iPhone 12,520,1.12,3,4,Reorder
+Branch 1,PT-009,Charging port iPhone 12,560,0.38,3,1,OK
+Branch 1,PT-010,Back glass iPhone 12,760,0.27,4,2,OK
+Branch 1,PT-011,Camera iPhone 12,840,0.12,1,1,Reorder
+Branch 1,PT-012,Speaker iPhone 12,440,0.15,1,1,Reorder
+Branch 1,PT-013,Screen iPhone 13,1480,1.35,3,3,Reorder
+Branch 1,PT-014,Battery iPhone 13,600,1.50,12,2,OK
+Branch 1,PT-015,Charging port iPhone 13,650,0.42,5,2,OK
+Branch 1,PT-016,Back glass iPhone 13,880,0.42,4,2,OK
+Branch 1,PT-017,Camera iPhone 13,970,0.23,3,2,OK
+Branch 1,PT-018,Speaker iPhone 13,510,0.27,3,2,OK
+Branch 1,PT-019,Screen iPhone 14,1750,1.23,2,2,Reorder
+Branch 1,PT-020,Battery iPhone 14,710,0.69,4,4,Reorder
+Branch 1,PT-021,Charging port iPhone 14,760,0.31,1,1,Reorder
+Branch 1,PT-022,Back glass iPhone 14,1040,0.35,3,2,OK
+Branch 1,PT-023,Camera iPhone 14,1150,0.08,2,1,OK
+Branch 1,PT-024,Speaker iPhone 14,600,0.12,1,1,Reorder
+Branch 1,PT-025,Screen iPhone 15,2080,0.58,6,3,OK
+Branch 1,PT-026,Battery iPhone 15,850,0.46,1,3,Reorder
+Branch 1,PT-027,Charging port iPhone 15,910,0.31,2,2,Reorder
+Branch 1,PT-028,Back glass iPhone 15,1240,0.12,2,1,OK
+Branch 1,PT-029,Camera iPhone 15,1370,0.04,0,1,Out of stock
+Branch 1,PT-030,Speaker iPhone 15,720,0.04,0,1,Out of stock
+Branch 1,PT-031,Screen iPhone XR,940,0.54,0,2,Out of stock
+Branch 1,PT-032,Battery iPhone XR,380,0.42,2,2,Reorder
+Branch 1,PT-033,Charging port iPhone XR,410,0.12,2,1,OK
+Branch 1,PT-034,Back glass iPhone XR,560,0.12,2,1,OK
+Branch 1,PT-035,Camera iPhone XR,620,0.12,0,1,Out of stock
+Branch 1,PT-036,Speaker iPhone XR,320,0.12,2,1,OK
+Branch 1,PT-037,Screen iPhone 8,740,0.15,1,1,Reorder
+Branch 1,PT-038,Battery iPhone 8,300,0.08,2,1,OK
+Branch 1,PT-039,Charging port iPhone 8,320,0.00,0,0,No recent demand
+Branch 1,PT-040,Back glass iPhone 8,440,0.12,1,1,Reorder
+Branch 1,PT-041,Camera iPhone 8,490,0.04,1,1,Reorder
+Branch 1,PT-042,Speaker iPhone 8,250,0.04,0,1,Out of stock
+Branch 1,PT-043,Screen Galaxy A52,940,0.73,5,2,OK
+Branch 1,PT-044,Battery Galaxy A52,380,0.54,5,2,OK
+Branch 1,PT-045,Charging port Galaxy A52,410,0.27,0,2,Out of stock
+Branch 1,PT-046,Back glass Galaxy A52,560,0.23,1,2,Reorder
+Branch 1,PT-047,Camera Galaxy A52,620,0.04,0,1,Out of stock
+Branch 1,PT-048,Speaker Galaxy A52,320,0.08,1,1,Reorder
+Branch 1,PT-049,Screen Galaxy S21,1480,0.58,8,1,OK
+Branch 1,PT-050,Battery Galaxy S21,600,0.19,2,2,Reorder
+Branch 1,PT-051,Charging port Galaxy S21,650,0.12,1,1,Reorder
+Branch 1,PT-052,Back glass Galaxy S21,880,0.19,3,2,OK
+Branch 1,PT-053,Camera Galaxy S21,970,0.08,2,1,OK
+Branch 1,PT-054,Speaker Galaxy S21,510,0.12,1,1,Reorder
+Branch 1,PT-055,Screen Galaxy S23,1950,0.54,5,2,OK
+Branch 1,PT-056,Battery Galaxy S23,790,0.50,4,1,OK
+Branch 1,PT-057,Charging port Galaxy S23,850,0.12,3,1,OK
+Branch 1,PT-058,Back glass Galaxy S23,1160,0.12,2,1,OK
+Branch 1,PT-059,Camera Galaxy S23,1280,0.12,1,1,Reorder
+Branch 1,PT-060,Speaker Galaxy S23,670,0.08,1,1,Reorder
+Branch 1,PT-061,Screen Redmi Note 11,740,0.58,1,2,Reorder
+Branch 1,PT-062,Battery Redmi Note 11,300,0.54,6,1,OK
+Branch 1,PT-063,Charging port Redmi Note 11,320,0.15,2,2,Reorder
+Branch 1,PT-064,Back glass Redmi Note 11,440,0.04,1,1,Reorder
+Branch 1,PT-065,Camera Redmi Note 11,490,0.00,1,0,No recent demand
+Branch 1,PT-066,Speaker Redmi Note 11,250,0.00,0,0,No recent demand
+Branch 1,PT-067,Screen Pixel 7,1550,0.15,0,1,Out of stock
+Branch 1,PT-068,Battery Pixel 7,630,0.15,2,1,OK
+Branch 1,PT-069,Charging port Pixel 7,680,0.12,3,1,OK
+Branch 1,PT-070,Back glass Pixel 7,920,0.04,0,1,Out of stock
+Branch 1,PT-071,Camera Pixel 7,1010,0.15,0,1,Out of stock
+Branch 1,PT-072,Speaker Pixel 7,530,0.00,2,0,No recent demand
+Branch 2,PT-001,Screen iPhone 11,1080,1.19,9,3,OK
+Branch 2,PT-002,Battery iPhone 11,440,0.73,4,2,OK
+Branch 2,PT-003,Charging port iPhone 11,470,0.35,1,2,Reorder
+Branch 2,PT-004,Back glass iPhone 11,640,0.19,2,1,OK
+Branch 2,PT-005,Camera iPhone 11,710,0.15,2,1,OK
+Branch 2,PT-006,Speaker iPhone 11,370,0.23,0,1,Out of stock
+Branch 2,PT-007,Screen iPhone 12,1280,1.38,7,2,OK
+Branch 2,PT-008,Battery iPhone 12,520,0.73,6,4,OK
+Branch 2,PT-009,Charging port iPhone 12,560,0.27,5,1,OK
+Branch 2,PT-010,Back glass iPhone 12,760,0.19,2,2,Reorder
+Branch 2,PT-011,Camera iPhone 12,840,0.04,0,1,Out of stock
+Branch 2,PT-012,Speaker iPhone 12,440,0.15,3,1,OK
+Branch 2,PT-013,Screen iPhone 13,1480,2.00,2,4,Reorder
+Branch 2,PT-014,Battery iPhone 13,600,1.31,6,2,OK
+Branch 2,PT-015,Charging port iPhone 13,650,0.50,2,2,Reorder
+Branch 2,PT-016,Back glass iPhone 13,880,0.23,2,1,OK
+Branch 2,PT-017,Camera iPhone 13,970,0.08,1,1,Reorder
+Branch 2,PT-018,Speaker iPhone 13,510,0.15,4,2,OK
+Branch 2,PT-019,Screen iPhone 14,1750,0.69,3,2,OK
+Branch 2,PT-020,Battery iPhone 14,710,0.62,5,4,OK
+Branch 2,PT-021,Charging port iPhone 14,760,0.27,2,2,Reorder
+Branch 2,PT-022,Back glass iPhone 14,1040,0.35,0,2,Out of stock
+Branch 2,PT-023,Camera iPhone 14,1150,0.27,2,2,Reorder
+Branch 2,PT-024,Speaker iPhone 14,600,0.12,2,1,OK
+Branch 2,PT-025,Screen iPhone 15,2080,0.58,1,3,Reorder
+Branch 2,PT-026,Battery iPhone 15,850,0.27,1,2,Reorder
+Branch 2,PT-027,Charging port iPhone 15,910,0.27,1,2,Reorder
+Branch 2,PT-028,Back glass iPhone 15,1240,0.19,2,1,OK
+Branch 2,PT-029,Camera iPhone 15,1370,0.04,0,1,Out of stock
+Branch 2,PT-030,Speaker iPhone 15,720,0.08,0,1,Out of stock
+Branch 2,PT-031,Screen iPhone XR,940,0.42,4,2,OK
+Branch 2,PT-032,Battery iPhone XR,380,0.35,4,2,OK
+Branch 2,PT-033,Charging port iPhone XR,410,0.15,2,1,OK
+Branch 2,PT-034,Back glass iPhone XR,560,0.15,1,1,Reorder
+Branch 2,PT-035,Camera iPhone XR,620,0.15,1,1,Reorder
+Branch 2,PT-036,Speaker iPhone XR,320,0.00,1,0,No recent demand
+Branch 2,PT-037,Screen iPhone 8,740,0.19,2,1,OK
+Branch 2,PT-038,Battery iPhone 8,300,0.19,1,2,Reorder
+Branch 2,PT-039,Charging port iPhone 8,320,0.00,2,0,No recent demand
+Branch 2,PT-040,Back glass iPhone 8,440,0.15,3,1,OK
+Branch 2,PT-041,Camera iPhone 8,490,0.04,1,1,Reorder
+Branch 2,PT-042,Speaker iPhone 8,250,0.12,0,2,Out of stock
+Branch 2,PT-043,Screen Galaxy A52,940,0.69,5,3,OK
+Branch 2,PT-044,Battery Galaxy A52,380,0.42,2,1,OK
+Branch 2,PT-045,Charging port Galaxy A52,410,0.27,1,2,Reorder
+Branch 2,PT-046,Back glass Galaxy A52,560,0.00,1,0,No recent demand
+Branch 2,PT-047,Camera Galaxy A52,620,0.04,0,1,Out of stock
+Branch 2,PT-048,Speaker Galaxy A52,320,0.12,1,1,Reorder
+Branch 2,PT-049,Screen Galaxy S21,1480,0.38,3,1,OK
+Branch 2,PT-050,Battery Galaxy S21,600,0.38,2,3,Reorder
+Branch 2,PT-051,Charging port Galaxy S21,650,0.27,1,2,Reorder
+Branch 2,PT-052,Back glass Galaxy S21,880,0.04,2,1,OK
+Branch 2,PT-053,Camera Galaxy S21,970,0.00,1,0,No recent demand
+Branch 2,PT-054,Speaker Galaxy S21,510,0.04,0,1,Out of stock
+Branch 2,PT-055,Screen Galaxy S23,1950,0.42,5,2,OK
+Branch 2,PT-056,Battery Galaxy S23,790,0.08,2,1,OK
+Branch 2,PT-057,Charging port Galaxy S23,850,0.19,3,1,OK
+Branch 2,PT-058,Back glass Galaxy S23,1160,0.00,0,0,No recent demand
+Branch 2,PT-059,Camera Galaxy S23,1280,0.12,1,1,Reorder
+Branch 2,PT-060,Speaker Galaxy S23,670,0.04,1,1,Reorder
+Branch 2,PT-061,Screen Redmi Note 11,740,0.38,3,2,OK
+Branch 2,PT-062,Battery Redmi Note 11,300,0.35,4,1,OK
+Branch 2,PT-063,Charging port Redmi Note 11,320,0.15,0,1,Out of stock
+Branch 2,PT-064,Back glass Redmi Note 11,440,0.00,1,0,No recent demand
+Branch 2,PT-065,Camera Redmi Note 11,490,0.08,1,1,Reorder
+Branch 2,PT-066,Speaker Redmi Note 11,250,0.04,1,1,Reorder
+Branch 2,PT-067,Screen Pixel 7,1550,0.19,3,1,OK
+Branch 2,PT-068,Battery Pixel 7,630,0.27,1,1,Reorder
+Branch 2,PT-069,Charging port Pixel 7,680,0.23,1,2,Reorder
+Branch 2,PT-070,Back glass Pixel 7,920,0.00,1,0,No recent demand
+Branch 2,PT-071,Camera Pixel 7,1010,0.00,2,0,No recent demand
+Branch 2,PT-072,Speaker Pixel 7,530,0.04,2,1,OK
+Branch 3,PT-001,Screen iPhone 11,1080,0.88,5,2,OK
+Branch 3,PT-002,Battery iPhone 11,440,0.38,1,1,Reorder
+Branch 3,PT-003,Charging port iPhone 11,470,0.23,3,2,OK
+Branch 3,PT-004,Back glass iPhone 11,640,0.27,2,2,Reorder
+Branch 3,PT-005,Camera iPhone 11,710,0.08,2,1,OK
+Branch 3,PT-006,Speaker iPhone 11,370,0.12,1,1,Reorder
+Branch 3,PT-007,Screen iPhone 12,1280,0.65,1,2,Reorder
+Branch 3,PT-008,Battery iPhone 12,520,0.62,1,3,Reorder
+Branch 3,PT-009,Charging port iPhone 12,560,0.35,3,1,OK
+Branch 3,PT-010,Back glass iPhone 12,760,0.19,1,2,Reorder
+Branch 3,PT-011,Camera iPhone 12,840,0.23,2,2,Reorder
+Branch 3,PT-012,Speaker iPhone 12,440,0.08,1,1,Reorder
+Branch 3,PT-013,Screen iPhone 13,1480,1.27,7,2,OK
+Branch 3,PT-014,Battery iPhone 13,600,0.65,8,2,OK
+Branch 3,PT-015,Charging port iPhone 13,650,0.19,1,1,Reorder
+Branch 3,PT-016,Back glass iPhone 13,880,0.19,1,1,Reorder
+Branch 3,PT-017,Camera iPhone 13,970,0.04,1,1,Reorder
+Branch 3,PT-018,Speaker iPhone 13,510,0.27,1,2,Reorder
+Branch 3,PT-019,Screen iPhone 14,1750,0.85,2,2,Reorder
+Branch 3,PT-020,Battery iPhone 14,710,0.46,4,3,OK
+Branch 3,PT-021,Charging port iPhone 14,760,0.50,2,2,Reorder
+Branch 3,PT-022,Back glass iPhone 14,1040,0.15,2,2,Reorder
+Branch 3,PT-023,Camera iPhone 14,1150,0.08,1,1,Reorder
+Branch 3,PT-024,Speaker iPhone 14,600,0.04,1,1,Reorder
+Branch 3,PT-025,Screen iPhone 15,2080,0.50,3,2,OK
+Branch 3,PT-026,Battery iPhone 15,850,0.31,3,2,OK
+Branch 3,PT-027,Charging port iPhone 15,910,0.23,1,2,Reorder
+Branch 3,PT-028,Back glass iPhone 15,1240,0.15,0,1,Out of stock
+Branch 3,PT-029,Camera iPhone 15,1370,0.15,2,1,OK
+Branch 3,PT-030,Speaker iPhone 15,720,0.04,0,1,Out of stock
+Branch 3,PT-031,Screen iPhone XR,940,0.62,5,3,OK
+Branch 3,PT-032,Battery iPhone XR,380,0.31,3,2,OK
+Branch 3,PT-033,Charging port iPhone XR,410,0.19,1,1,Reorder
+Branch 3,PT-034,Back glass iPhone XR,560,0.04,0,1,Out of stock
+Branch 3,PT-035,Camera iPhone XR,620,0.08,2,1,OK
+Branch 3,PT-036,Speaker iPhone XR,320,0.04,2,1,OK
+Branch 3,PT-037,Screen iPhone 8,740,0.04,1,1,Reorder
+Branch 3,PT-038,Battery iPhone 8,300,0.23,2,2,Reorder
+Branch 3,PT-039,Charging port iPhone 8,320,0.04,0,1,Out of stock
+Branch 3,PT-040,Back glass iPhone 8,440,0.04,1,1,Reorder
+Branch 3,PT-041,Camera iPhone 8,490,0.04,0,1,Out of stock
+Branch 3,PT-042,Speaker iPhone 8,250,0.04,1,1,Reorder
+Branch 3,PT-043,Screen Galaxy A52,940,0.65,2,2,Reorder
+Branch 3,PT-044,Battery Galaxy A52,380,0.23,2,1,OK
+Branch 3,PT-045,Charging port Galaxy A52,410,0.23,3,2,OK
+Branch 3,PT-046,Back glass Galaxy A52,560,0.15,2,2,Reorder
+Branch 3,PT-047,Camera Galaxy A52,620,0.08,1,1,Reorder
+Branch 3,PT-048,Speaker Galaxy A52,320,0.08,3,1,OK
+Branch 3,PT-049,Screen Galaxy S21,1480,0.23,0,1,Out of stock
+Branch 3,PT-050,Battery Galaxy S21,600,0.38,3,3,Reorder
+Branch 3,PT-051,Charging port Galaxy S21,650,0.00,1,0,No recent demand
+Branch 3,PT-052,Back glass Galaxy S21,880,0.08,3,1,OK
+Branch 3,PT-053,Camera Galaxy S21,970,0.15,2,1,OK
+Branch 3,PT-054,Speaker Galaxy S21,510,0.04,1,1,Reorder
+Branch 3,PT-055,Screen Galaxy S23,1950,0.38,3,2,OK
+Branch 3,PT-056,Battery Galaxy S23,790,0.19,1,1,Reorder
+Branch 3,PT-057,Charging port Galaxy S23,850,0.04,0,1,Out of stock
+Branch 3,PT-058,Back glass Galaxy S23,1160,0.00,2,0,No recent demand
+Branch 3,PT-059,Camera Galaxy S23,1280,0.00,1,0,No recent demand
+Branch 3,PT-060,Speaker Galaxy S23,670,0.04,1,1,Reorder
+Branch 3,PT-061,Screen Redmi Note 11,740,0.46,1,2,Reorder
+Branch 3,PT-062,Battery Redmi Note 11,300,0.31,3,1,OK
+Branch 3,PT-063,Charging port Redmi Note 11,320,0.15,3,1,OK
+Branch 3,PT-064,Back glass Redmi Note 11,440,0.08,0,1,Out of stock
+Branch 3,PT-065,Camera Redmi Note 11,490,0.15,2,2,Reorder
+Branch 3,PT-066,Speaker Redmi Note 11,250,0.00,1,0,No recent demand
+Branch 3,PT-067,Screen Pixel 7,1550,0.23,4,1,OK
+Branch 3,PT-068,Battery Pixel 7,630,0.19,1,1,Reorder
+Branch 3,PT-069,Charging port Pixel 7,680,0.12,1,1,Reorder
+Branch 3,PT-070,Back glass Pixel 7,920,0.04,1,1,Reorder
+Branch 3,PT-071,Camera Pixel 7,1010,0.00,1,0,No recent demand
+Branch 3,PT-072,Speaker Pixel 7,530,0.00,0,0,No recent demand
+Branch 4,PT-001,Screen iPhone 11,1080,0.38,2,1,OK
+Branch 4,PT-002,Battery iPhone 11,440,0.58,4,2,OK
+Branch 4,PT-003,Charging port iPhone 11,470,0.35,2,2,Reorder
+Branch 4,PT-004,Back glass iPhone 11,640,0.08,2,1,OK
+Branch 4,PT-005,Camera iPhone 11,710,0.00,0,0,No recent demand
+Branch 4,PT-006,Speaker iPhone 11,370,0.19,1,1,Reorder
+Branch 4,PT-007,Screen iPhone 12,1280,0.58,2,2,Reorder
+Branch 4,PT-008,Battery iPhone 12,520,0.62,7,3,OK
+Branch 4,PT-009,Charging port iPhone 12,560,0.23,4,1,OK
+Branch 4,PT-010,Back glass iPhone 12,760,0.27,1,2,Reorder
+Branch 4,PT-011,Camera iPhone 12,840,0.15,1,2,Reorder
+Branch 4,PT-012,Speaker iPhone 12,440,0.15,2,1,OK
+Branch 4,PT-013,Screen iPhone 13,1480,0.69,4,2,OK
+Branch 4,PT-014,Battery iPhone 13,600,0.62,5,1,OK
+Branch 4,PT-015,Charging port iPhone 13,650,0.50,3,2,OK
+Branch 4,PT-016,Back glass iPhone 13,880,0.08,0,1,Out of stock
+Branch 4,PT-017,Camera iPhone 13,970,0.08,1,1,Reorder
+Branch 4,PT-018,Speaker iPhone 13,510,0.04,1,1,Reorder
+Branch 4,PT-019,Screen iPhone 14,1750,0.77,5,2,OK
+Branch 4,PT-020,Battery iPhone 14,710,0.27,4,2,OK
+Branch 4,PT-021,Charging port iPhone 14,760,0.35,3,1,OK
+Branch 4,PT-022,Back glass iPhone 14,1040,0.19,1,2,Reorder
+Branch 4,PT-023,Camera iPhone 14,1150,0.23,2,2,Reorder
+Branch 4,PT-024,Speaker iPhone 14,600,0.08,1,1,Reorder
+Branch 4,PT-025,Screen iPhone 15,2080,0.58,4,3,OK
+Branch 4,PT-026,Battery iPhone 15,850,0.31,1,2,Reorder
+Branch 4,PT-027,Charging port iPhone 15,910,0.27,3,2,OK
+Branch 4,PT-028,Back glass iPhone 15,1240,0.08,2,1,OK
+Branch 4,PT-029,Camera iPhone 15,1370,0.08,1,1,Reorder
+Branch 4,PT-030,Speaker iPhone 15,720,0.08,0,1,Out of stock
+Branch 4,PT-031,Screen iPhone XR,940,0.19,2,2,Reorder
+Branch 4,PT-032,Battery iPhone XR,380,0.12,1,1,Reorder
+Branch 4,PT-033,Charging port iPhone XR,410,0.12,1,1,Reorder
+Branch 4,PT-034,Back glass iPhone XR,560,0.04,1,1,Reorder
+Branch 4,PT-035,Camera iPhone XR,620,0.00,0,0,No recent demand
+Branch 4,PT-036,Speaker iPhone XR,320,0.04,0,1,Out of stock
+Branch 4,PT-037,Screen iPhone 8,740,0.08,3,1,OK
+Branch 4,PT-038,Battery iPhone 8,300,0.19,1,2,Reorder
+Branch 4,PT-039,Charging port iPhone 8,320,0.12,0,1,Out of stock
+Branch 4,PT-040,Back glass iPhone 8,440,0.08,2,1,OK
+Branch 4,PT-041,Camera iPhone 8,490,0.04,1,1,Reorder
+Branch 4,PT-042,Speaker iPhone 8,250,0.08,1,1,Reorder
+Branch 4,PT-043,Screen Galaxy A52,940,0.46,2,2,Reorder
+Branch 4,PT-044,Battery Galaxy A52,380,0.23,2,1,OK
+Branch 4,PT-045,Charging port Galaxy A52,410,0.08,3,1,OK
+Branch 4,PT-046,Back glass Galaxy A52,560,0.08,1,1,Reorder
+Branch 4,PT-047,Camera Galaxy A52,620,0.08,1,1,Reorder
+Branch 4,PT-048,Speaker Galaxy A52,320,0.04,0,1,Out of stock
+Branch 4,PT-049,Screen Galaxy S21,1480,0.50,4,2,OK
+Branch 4,PT-050,Battery Galaxy S21,600,0.23,3,2,OK
+Branch 4,PT-051,Charging port Galaxy S21,650,0.19,2,2,Reorder
+Branch 4,PT-052,Back glass Galaxy S21,880,0.15,2,2,Reorder
+Branch 4,PT-053,Camera Galaxy S21,970,0.04,1,1,Reorder
+Branch 4,PT-054,Speaker Galaxy S21,510,0.04,2,1,OK
+Branch 4,PT-055,Screen Galaxy S23,1950,0.08,1,1,Reorder
+Branch 4,PT-056,Battery Galaxy S23,790,0.15,3,1,OK
+Branch 4,PT-057,Charging port Galaxy S23,850,0.04,1,1,Reorder
+Branch 4,PT-058,Back glass Galaxy S23,1160,0.04,0,1,Out of stock
+Branch 4,PT-059,Camera Galaxy S23,1280,0.04,0,1,Out of stock
+Branch 4,PT-060,Speaker Galaxy S23,670,0.04,1,1,Reorder
+Branch 4,PT-061,Screen Redmi Note 11,740,0.50,2,2,Reorder
+Branch 4,PT-062,Battery Redmi Note 11,300,0.23,3,1,OK
+Branch 4,PT-063,Charging port Redmi Note 11,320,0.12,2,1,OK
+Branch 4,PT-064,Back glass Redmi Note 11,440,0.15,1,1,Reorder
+Branch 4,PT-065,Camera Redmi Note 11,490,0.08,1,1,Reorder
+Branch 4,PT-066,Speaker Redmi Note 11,250,0.08,1,1,Reorder
+Branch 4,PT-067,Screen Pixel 7,1550,0.31,3,1,OK
+Branch 4,PT-068,Battery Pixel 7,630,0.19,1,1,Reorder
+Branch 4,PT-069,Charging port Pixel 7,680,0.12,2,1,OK
+Branch 4,PT-070,Back glass Pixel 7,920,0.04,1,1,Reorder
+Branch 4,PT-071,Camera Pixel 7,1010,0.00,2,0,No recent demand
+Branch 4,PT-072,Speaker Pixel 7,530,0.00,1,0,No recent demand
+Branch 5,PT-001,Screen iPhone 11,1080,0.42,2,1,OK
+Branch 5,PT-002,Battery iPhone 11,440,0.35,0,1,Out of stock
+Branch 5,PT-003,Charging port iPhone 11,470,0.31,4,2,OK
+Branch 5,PT-004,Back glass iPhone 11,640,0.04,0,1,Out of stock
+Branch 5,PT-005,Camera iPhone 11,710,0.12,0,1,Out of stock
+Branch 5,PT-006,Speaker iPhone 11,370,0.08,2,1,OK
+Branch 5,PT-007,Screen iPhone 12,1280,0.81,7,2,OK
+Branch 5,PT-008,Battery iPhone 12,520,0.50,0,3,Out of stock
+Branch 5,PT-009,Charging port iPhone 12,560,0.23,1,1,Reorder
+Branch 5,PT-010,Back glass iPhone 12,760,0.12,1,1,Reorder
+Branch 5,PT-011,Camera iPhone 12,840,0.08,1,1,Reorder
+Branch 5,PT-012,Speaker iPhone 12,440,0.00,1,0,No recent demand
+Branch 5,PT-013,Screen iPhone 13,1480,1.08,8,2,OK
+Branch 5,PT-014,Battery iPhone 13,600,0.23,5,1,OK
+Branch 5,PT-015,Charging port iPhone 13,650,0.23,2,1,OK
+Branch 5,PT-016,Back glass iPhone 13,880,0.08,1,1,Reorder
+Branch 5,PT-017,Camera iPhone 13,970,0.15,2,2,Reorder
+Branch 5,PT-018,Speaker iPhone 13,510,0.08,0,1,Out of stock
+Branch 5,PT-019,Screen iPhone 14,1750,0.73,2,2,Reorder
+Branch 5,PT-020,Battery iPhone 14,710,0.31,4,2,OK
+Branch 5,PT-021,Charging port iPhone 14,760,0.19,2,1,OK
+Branch 5,PT-022,Back glass iPhone 14,1040,0.19,2,2,Reorder
+Branch 5,PT-023,Camera iPhone 14,1150,0.19,2,2,Reorder
+Branch 5,PT-024,Speaker iPhone 14,600,0.04,2,1,OK
+Branch 5,PT-025,Screen iPhone 15,2080,0.35,1,2,Reorder
+Branch 5,PT-026,Battery iPhone 15,850,0.08,1,1,Reorder
+Branch 5,PT-027,Charging port iPhone 15,910,0.08,3,1,OK
+Branch 5,PT-028,Back glass iPhone 15,1240,0.08,0,1,Out of stock
+Branch 5,PT-029,Camera iPhone 15,1370,0.00,1,0,No recent demand
+Branch 5,PT-030,Speaker iPhone 15,720,0.00,0,0,No recent demand
+Branch 5,PT-031,Screen iPhone XR,940,0.38,0,2,Out of stock
+Branch 5,PT-032,Battery iPhone XR,380,0.31,3,2,OK
+Branch 5,PT-033,Charging port iPhone XR,410,0.12,1,1,Reorder
+Branch 5,PT-034,Back glass iPhone XR,560,0.04,2,1,OK
+Branch 5,PT-035,Camera iPhone XR,620,0.08,0,1,Out of stock
+Branch 5,PT-036,Speaker iPhone XR,320,0.00,2,0,No recent demand
+Branch 5,PT-037,Screen iPhone 8,740,0.19,0,1,Out of stock
+Branch 5,PT-038,Battery iPhone 8,300,0.19,2,2,Reorder
+Branch 5,PT-039,Charging port iPhone 8,320,0.00,0,0,No recent demand
+Branch 5,PT-040,Back glass iPhone 8,440,0.04,0,1,Out of stock
+Branch 5,PT-041,Camera iPhone 8,490,0.00,0,0,No recent demand
+Branch 5,PT-042,Speaker iPhone 8,250,0.08,1,1,Reorder
+Branch 5,PT-043,Screen Galaxy A52,940,0.38,2,2,Reorder
+Branch 5,PT-044,Battery Galaxy A52,380,0.35,2,1,OK
+Branch 5,PT-045,Charging port Galaxy A52,410,0.27,1,2,Reorder
+Branch 5,PT-046,Back glass Galaxy A52,560,0.19,1,2,Reorder
+Branch 5,PT-047,Camera Galaxy A52,620,0.04,2,1,OK
+Branch 5,PT-048,Speaker Galaxy A52,320,0.04,2,1,OK
+Branch 5,PT-049,Screen Galaxy S21,1480,0.15,2,1,OK
+Branch 5,PT-050,Battery Galaxy S21,600,0.19,3,2,OK
+Branch 5,PT-051,Charging port Galaxy S21,650,0.12,1,1,Reorder
+Branch 5,PT-052,Back glass Galaxy S21,880,0.08,3,1,OK
+Branch 5,PT-053,Camera Galaxy S21,970,0.00,2,0,No recent demand
+Branch 5,PT-054,Speaker Galaxy S21,510,0.00,0,0,No recent demand
+Branch 5,PT-055,Screen Galaxy S23,1950,0.27,0,1,Out of stock
+Branch 5,PT-056,Battery Galaxy S23,790,0.19,1,1,Reorder
+Branch 5,PT-057,Charging port Galaxy S23,850,0.12,1,1,Reorder
+Branch 5,PT-058,Back glass Galaxy S23,1160,0.15,2,1,OK
+Branch 5,PT-059,Camera Galaxy S23,1280,0.04,1,1,Reorder
+Branch 5,PT-060,Speaker Galaxy S23,670,0.04,1,1,Reorder
+Branch 5,PT-061,Screen Redmi Note 11,740,0.35,1,2,Reorder
+Branch 5,PT-062,Battery Redmi Note 11,300,0.27,1,1,Reorder
+Branch 5,PT-063,Charging port Redmi Note 11,320,0.12,0,1,Out of stock
+Branch 5,PT-064,Back glass Redmi Note 11,440,0.00,2,0,No recent demand
+Branch 5,PT-065,Camera Redmi Note 11,490,0.00,1,0,No recent demand
+Branch 5,PT-066,Speaker Redmi Note 11,250,0.04,0,1,Out of stock
+Branch 5,PT-067,Screen Pixel 7,1550,0.15,1,1,Reorder
+Branch 5,PT-068,Battery Pixel 7,630,0.12,0,1,Out of stock
+Branch 5,PT-069,Charging port Pixel 7,680,0.04,3,1,OK
+Branch 5,PT-070,Back glass Pixel 7,920,0.00,0,0,No recent demand
+Branch 5,PT-071,Camera Pixel 7,1010,0.04,1,1,Reorder
+Branch 5,PT-072,Speaker Pixel 7,530,0.00,0,0,No recent demand
+Branch 6,PT-001,Screen iPhone 11,1080,0.58,2,2,Reorder
+Branch 6,PT-002,Battery iPhone 11,440,0.27,3,1,OK
+Branch 6,PT-003,Charging port iPhone 11,470,0.19,1,1,Reorder
+Branch 6,PT-004,Back glass iPhone 11,640,0.15,3,1,OK
+Branch 6,PT-005,Camera iPhone 11,710,0.15,3,1,OK
+Branch 6,PT-006,Speaker iPhone 11,370,0.08,0,1,Out of stock
+Branch 6,PT-007,Screen iPhone 12,1280,0.23,2,1,OK
+Branch 6,PT-008,Battery iPhone 12,520,0.15,0,2,Out of stock
+Branch 6,PT-009,Charging port iPhone 12,560,0.15,1,1,Reorder
+Branch 6,PT-010,Back glass iPhone 12,760,0.15,1,2,Reorder
+Branch 6,PT-011,Camera iPhone 12,840,0.04,2,1,OK
+Branch 6,PT-012,Speaker iPhone 12,440,0.08,2,1,OK
+Branch 6,PT-013,Screen iPhone 13,1480,0.54,3,2,OK
+Branch 6,PT-014,Battery iPhone 13,600,0.54,5,1,OK
+Branch 6,PT-015,Charging port iPhone 13,650,0.15,3,1,OK
+Branch 6,PT-016,Back glass iPhone 13,880,0.12,2,1,OK
+Branch 6,PT-017,Camera iPhone 13,970,0.08,2,1,OK
+Branch 6,PT-018,Speaker iPhone 13,510,0.00,2,0,No recent demand
+Branch 6,PT-019,Screen iPhone 14,1750,0.31,5,1,OK
+Branch 6,PT-020,Battery iPhone 14,710,0.19,2,2,Reorder
+Branch 6,PT-021,Charging port iPhone 14,760,0.12,0,1,Out of stock
+Branch 6,PT-022,Back glass iPhone 14,1040,0.12,2,1,OK
+Branch 6,PT-023,Camera iPhone 14,1150,0.12,1,1,Reorder
+Branch 6,PT-024,Speaker iPhone 14,600,0.00,0,0,No recent demand
+Branch 6,PT-025,Screen iPhone 15,2080,0.27,3,2,OK
+Branch 6,PT-026,Battery iPhone 15,850,0.23,5,2,OK
+Branch 6,PT-027,Charging port iPhone 15,910,0.12,2,1,OK
+Branch 6,PT-028,Back glass iPhone 15,1240,0.08,2,1,OK
+Branch 6,PT-029,Camera iPhone 15,1370,0.00,0,0,No recent demand
+Branch 6,PT-030,Speaker iPhone 15,720,0.00,2,0,No recent demand
+Branch 6,PT-031,Screen iPhone XR,940,0.19,1,2,Reorder
+Branch 6,PT-032,Battery iPhone XR,380,0.23,2,2,Reorder
+Branch 6,PT-033,Charging port iPhone XR,410,0.00,2,0,No recent demand
+Branch 6,PT-034,Back glass iPhone XR,560,0.08,1,1,Reorder
+Branch 6,PT-035,Camera iPhone XR,620,0.04,1,1,Reorder
+Branch 6,PT-036,Speaker iPhone XR,320,0.04,2,1,OK
+Branch 6,PT-037,Screen iPhone 8,740,0.00,0,0,No recent demand
+Branch 6,PT-038,Battery iPhone 8,300,0.12,1,1,Reorder
+Branch 6,PT-039,Charging port iPhone 8,320,0.12,0,1,Out of stock
+Branch 6,PT-040,Back glass iPhone 8,440,0.00,2,0,No recent demand
+Branch 6,PT-041,Camera iPhone 8,490,0.00,1,0,No recent demand
+Branch 6,PT-042,Speaker iPhone 8,250,0.00,0,0,No recent demand
+Branch 6,PT-043,Screen Galaxy A52,940,0.27,1,2,Reorder
+Branch 6,PT-044,Battery Galaxy A52,380,0.31,3,1,OK
+Branch 6,PT-045,Charging port Galaxy A52,410,0.12,1,2,Reorder
+Branch 6,PT-046,Back glass Galaxy A52,560,0.04,0,1,Out of stock
+Branch 6,PT-047,Camera Galaxy A52,620,0.04,0,1,Out of stock
+Branch 6,PT-048,Speaker Galaxy A52,320,0.00,2,0,No recent demand
+Branch 6,PT-049,Screen Galaxy S21,1480,0.27,1,1,Reorder
+Branch 6,PT-050,Battery Galaxy S21,600,0.27,3,2,OK
+Branch 6,PT-051,Charging port Galaxy S21,650,0.12,1,1,Reorder
+Branch 6,PT-052,Back glass Galaxy S21,880,0.04,1,1,Reorder
+Branch 6,PT-053,Camera Galaxy S21,970,0.00,0,0,No recent demand
+Branch 6,PT-054,Speaker Galaxy S21,510,0.04,1,1,Reorder
+Branch 6,PT-055,Screen Galaxy S23,1950,0.27,2,1,OK
+Branch 6,PT-056,Battery Galaxy S23,790,0.19,2,1,OK
+Branch 6,PT-057,Charging port Galaxy S23,850,0.08,1,1,Reorder
+Branch 6,PT-058,Back glass Galaxy S23,1160,0.00,2,0,No recent demand
+Branch 6,PT-059,Camera Galaxy S23,1280,0.00,2,0,No recent demand
+Branch 6,PT-060,Speaker Galaxy S23,670,0.00,1,0,No recent demand
+Branch 6,PT-061,Screen Redmi Note 11,740,0.19,1,1,Reorder
+Branch 6,PT-062,Battery Redmi Note 11,300,0.31,3,1,OK
+Branch 6,PT-063,Charging port Redmi Note 11,320,0.12,3,1,OK
+Branch 6,PT-064,Back glass Redmi Note 11,440,0.08,2,1,OK
+Branch 6,PT-065,Camera Redmi Note 11,490,0.04,0,1,Out of stock
+Branch 6,PT-066,Speaker Redmi Note 11,250,0.00,1,0,No recent demand
+Branch 6,PT-067,Screen Pixel 7,1550,0.19,0,1,Out of stock
+Branch 6,PT-068,Battery Pixel 7,630,0.08,0,1,Out of stock
+Branch 6,PT-069,Charging port Pixel 7,680,0.00,1,0,No recent demand
+Branch 6,PT-070,Back glass Pixel 7,920,0.08,0,1,Out of stock
+Branch 6,PT-071,Camera Pixel 7,1010,0.00,1,0,No recent demand
+Branch 6,PT-072,Speaker Pixel 7,530,0.04,0,1,Out of stock

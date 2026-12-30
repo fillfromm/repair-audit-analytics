@@ -1,0 +1,109 @@
+service_name,device_model,list_price
+Screen replacement,iPhone 11,2560
+Screen replacement,iPhone 12,3040
+Screen replacement,iPhone 13,3520
+Screen replacement,iPhone 14,4160
+Screen replacement,iPhone 15,4960
+Screen replacement,iPhone XR,2240
+Screen replacement,iPhone 8,1760
+Screen replacement,Galaxy A52,2240
+Screen replacement,Galaxy S21,3520
+Screen replacement,Galaxy S23,4640
+Screen replacement,Redmi Note 11,1760
+Screen replacement,Pixel 7,3680
+Battery replacement,iPhone 11,1040
+Battery replacement,iPhone 12,1240
+Battery replacement,iPhone 13,1430
+Battery replacement,iPhone 14,1690
+Battery replacement,iPhone 15,2020
+Battery replacement,iPhone XR,910
+Battery replacement,iPhone 8,720
+Battery replacement,Galaxy A52,910
+Battery replacement,Galaxy S21,1430
+Battery replacement,Galaxy S23,1880
+Battery replacement,Redmi Note 11,720
+Battery replacement,Pixel 7,1490
+Charging port replacement,iPhone 11,1120
+Charging port replacement,iPhone 12,1330
+Charging port replacement,iPhone 13,1540
+Charging port replacement,iPhone 14,1820
+Charging port replacement,iPhone 15,2170
+Charging port replacement,iPhone XR,980
+Charging port replacement,iPhone 8,770
+Charging port replacement,Galaxy A52,980
+Charging port replacement,Galaxy S21,1540
+Charging port replacement,Galaxy S23,2030
+Charging port replacement,Redmi Note 11,770
+Charging port replacement,Pixel 7,1610
+Back glass replacement,iPhone 11,1520
+Back glass replacement,iPhone 12,1800
+Back glass replacement,iPhone 13,2090
+Back glass replacement,iPhone 14,2470
+Back glass replacement,iPhone 15,2940
+Back glass replacement,iPhone XR,1330
+Back glass replacement,iPhone 8,1040
+Back glass replacement,Galaxy A52,1330
+Back glass replacement,Galaxy S21,2090
+Back glass replacement,Galaxy S23,2760
+Back glass replacement,Redmi Note 11,1040
+Back glass replacement,Pixel 7,2180
+Camera replacement,iPhone 11,1680
+Camera replacement,iPhone 12,2000
+Camera replacement,iPhone 13,2310
+Camera replacement,iPhone 14,2730
+Camera replacement,iPhone 15,3260
+Camera replacement,iPhone XR,1470
+Camera replacement,iPhone 8,1160
+Camera replacement,Galaxy A52,1470
+Camera replacement,Galaxy S21,2310
+Camera replacement,Galaxy S23,3040
+Camera replacement,Redmi Note 11,1160
+Camera replacement,Pixel 7,2420
+Speaker replacement,iPhone 11,880
+Speaker replacement,iPhone 12,1040
+Speaker replacement,iPhone 13,1210
+Speaker replacement,iPhone 14,1430
+Speaker replacement,iPhone 15,1700
+Speaker replacement,iPhone XR,770
+Speaker replacement,iPhone 8,600
+Speaker replacement,Galaxy A52,770
+Speaker replacement,Galaxy S21,1210
+Speaker replacement,Galaxy S23,1600
+Speaker replacement,Redmi Note 11,600
+Speaker replacement,Pixel 7,1260
+Diagnostics,iPhone 11,320
+Diagnostics,iPhone 12,380
+Diagnostics,iPhone 13,440
+Diagnostics,iPhone 14,520
+Diagnostics,iPhone 15,620
+Diagnostics,iPhone XR,280
+Diagnostics,iPhone 8,220
+Diagnostics,Galaxy A52,280
+Diagnostics,Galaxy S21,440
+Diagnostics,Galaxy S23,580
+Diagnostics,Redmi Note 11,220
+Diagnostics,Pixel 7,460
+Cleaning,iPhone 11,400
+Cleaning,iPhone 12,480
+Cleaning,iPhone 13,550
+Cleaning,iPhone 14,650
+Cleaning,iPhone 15,780
+Cleaning,iPhone XR,350
+Cleaning,iPhone 8,280
+Cleaning,Galaxy A52,350
+Cleaning,Galaxy S21,550
+Cleaning,Galaxy S23,720
+Cleaning,Redmi Note 11,280
+Cleaning,Pixel 7,580
+Software restore,iPhone 11,640
+Software restore,iPhone 12,760
+Software restore,iPhone 13,880
+Software restore,iPhone 14,1040
+Software restore,iPhone 15,1240
+Software restore,iPhone XR,560
+Software restore,iPhone 8,440
+Software restore,Galaxy A52,560
+Software restore,Galaxy S21,880
+Software restore,Galaxy S23,1160
+Software restore,Redmi Note 11,440
+Software restore,Pixel 7,920
