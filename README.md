@@ -43,6 +43,9 @@ order separately.
 
 The Power BI page shows the number of orders, the error rate per branch and the most common error types,
 with a branch filter. It uses four tables from `data/powerbi`, single-direction relationships and DAX measures.
+The highlighted bar and the chart titles are DAX measures, so they change with the branch filter.
+Colors and fonts come from a theme file: [`docs/powerbi_theme.json`](docs/powerbi_theme.json).
+
 Parts analytics is available in SQL and is not on the dashboard yet.
 
 ## Results
